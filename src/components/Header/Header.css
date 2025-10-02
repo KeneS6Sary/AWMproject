@@ -1,0 +1,78 @@
+/* src/components/Header/Header.css */
+.header {
+    background-color: #3b82f6; /* blue-500 */
+    color: white;
+    padding: 12px 24px;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.header-controls {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.user-text {
+    font-size: 14px;
+}
+
+.user-role {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+/* Кнопки */
+.btn {
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.btn.ghost {
+    background: transparent;
+    color: white;
+}
+
+.btn.ghost:hover {
+    background: #2563eb; /* hover:bg-blue-600 */
+}
+
+.btn.outline {
+    background: white;
+    color: #3b82f6;
+    border: 1px solid #d1d5db;
+}
+
+.btn.outline:hover {
+    background: #f3f4f6; /* gray-100 */
+}
+
+/* Иконки */
+.icon {
+    width: 16px;
+    height: 16px;
+}
