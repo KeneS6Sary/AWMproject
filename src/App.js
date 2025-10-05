@@ -24,15 +24,22 @@ function App() {
     };
 
     return (
-        <div style={{ display: "flex", height: "100vh" }}>
-            {/* Sidebar слева */}
-            <Sidebar activePage={activePage} onPageChange={setActivePage} />
+        <div style={{ display: "flex", flexDirection: "column", height: "100vh" }}>
+            {/* Header теперь сверху */}
+            <Header currentPage={activePage} />
 
-            {/* Основной блок справа */}
-            <div style={{ flex: 1, display: "flex", flexDirection: "column" }}>
-                <Header currentPage={activePage} />
+            {/* Основная часть: Sidebar слева, контент справа */}
+            <div style={{ display: "flex", flex: 1, overflow: "hidden" }}>
+                <Sidebar activePage={activePage} onPageChange={setActivePage} />
 
-                <main style={{ padding: "20px", overflowY: "auto" }}>
+                <main
+                    style={{
+                        flex: 1,
+                        padding: "20px",
+                        overflowY: "auto",
+                        backgroundColor: "#f9fafb",
+                    }}
+                >
                     {renderPage()}
                 </main>
             </div>
